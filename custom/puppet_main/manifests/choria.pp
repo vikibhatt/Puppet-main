@@ -9,4 +9,10 @@ class puppet_main::choria {
       network_broker => true,
     }
   }
+
+  if $trusted['certname'] == 'mavrik.localdomain' {
+    class { 'choria::broker':
+      network_broker => true,
+    }
+  }
 }
