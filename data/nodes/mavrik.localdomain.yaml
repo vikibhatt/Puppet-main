@@ -1,0 +1,3 @@
+---
+mcollective::plugin_classes:
+  - mcollective_agent_shell
