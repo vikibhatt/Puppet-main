@@ -12,6 +12,6 @@ mcollective_agent_shell::policies:
 mcollective_agent_puppet::policies:
   - action: "allow"
     callers: "choria=root.mcollective"
-    actions: "status last_run_summary"
+    actions: "status last_run_summary runonce"
     facts: "*"
     classes: "*"
