@@ -13,4 +13,5 @@ mod 'puppetlabs-inifile', '6.6.1'
 mod 'puppetlabs-stdlib', '9.7.0'
 mod 'puppetlabs-cron_core', '2.1.0'
 mod 'mcollective_agent_shell',
-  :git => 'https://github.com/choria-plugins/shell-agent.git'
+  :git => 'https://github.com/choria-plugins/shell-agent.git',
+  :ref => 'main'
