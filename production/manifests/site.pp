@@ -1,3 +1,3 @@
 node default {
-  include custom
+  include puppet_main
 }
