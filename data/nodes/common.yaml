@@ -1,0 +1,17 @@
+---
+mcollective::plugin_classes:
+  - mcollective_agent_shell
+
+mcollective_agent_shell::policies:
+  - action: "allow"
+    callers: "choria=root.mcollective"
+    actions: "run"
+    facts: "*"
+    classes: "*"
+
+mcollective_agent_puppet::policies:
+  - action: "allow"
+    callers: "choria=root.mcollective"
+    actions: "status last_run_summary"
+    facts: "*"
+    classes: "*"
