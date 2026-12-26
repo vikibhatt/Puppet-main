@@ -1,9 +1,0 @@
-{
-  "name": "vikibhatt-puppet_main",
-  "version": "0.1.0",
-  "author": "vikibhatt",
-  "summary": "Base configuration for my Puppet nodes",
-  "license": "Apache-2.0",
-  "source": "https://github.com/vikibhatt/Puppet-main",
-  "dependencies": []
-}
