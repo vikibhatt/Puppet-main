@@ -4,5 +4,7 @@ class puppet_main {
   }
   include puppet_main::choria
   include mcollective_agent_shell
-  include puppet_main::config
+  if $facts['kernel'] == 'Linux' {
+    include puppet_main::config
+  }
 }
