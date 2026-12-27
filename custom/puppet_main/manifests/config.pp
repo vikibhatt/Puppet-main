@@ -1,4 +1,4 @@
-class puppet::working_dir {
+class puppet_main::working_dir {
 
   file { '/var/lib/puppet-cwd':
     ensure => directory,
