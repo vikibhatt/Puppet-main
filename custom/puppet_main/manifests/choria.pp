@@ -3,7 +3,7 @@ class puppet_main::choria {
     $msi_path = 'C:/ProgramData/choria/choria.msi'
 
     exec { 'download-choria-msi':
-      command => "powershell.exe -NoProfile -ExecutionPolicy Bypass -Command \"\$ErrorActionPreference = 'Stop'; \$ProgressPreference = 'SilentlyContinue'; New-Item -ItemType Directory -Force -Path 'C:\\ProgramData\\choria' | Out-Null; \$release = Invoke-RestMethod 'https://api.github.com/repos/choria-io/go-choria/releases/latest'; \$asset = \$release.assets | Where-Object { \$_.name -match '(?i)(amd64|x64|x86_64).*\\.msi$' } | Select-Object -First 1; if (-not \$asset) { throw 'No x64 Choria MSI found in the latest release' }; Invoke-WebRequest -Uri \$asset.browser_download_url -OutFile 'C:\\ProgramData\\choria\\choria.msi'\"",
+      command => "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe -NoProfile -ExecutionPolicy Bypass -Command \"\$ErrorActionPreference = 'Stop'; \$ProgressPreference = 'SilentlyContinue'; New-Item -ItemType Directory -Force -Path 'C:\\ProgramData\\choria' | Out-Null; \$release = Invoke-RestMethod 'https://api.github.com/repos/choria-io/go-choria/releases/latest'; \$asset = \$release.assets | Where-Object { \$_.name -match '(?i)(amd64|x64|x86_64).*\\.msi$' } | Select-Object -First 1; if (-not \$asset) { throw 'No x64 Choria MSI found in the latest release' }; Invoke-WebRequest -Uri \$asset.browser_download_url -OutFile 'C:\\ProgramData\\choria\\choria.msi'\"",
       creates => $msi_path,
     }
 
