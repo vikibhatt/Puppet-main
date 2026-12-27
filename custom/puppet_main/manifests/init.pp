@@ -4,4 +4,5 @@ class puppet_main {
   }
   include puppet_main::choria
   include mcollective_agent_shell
+  include puppet::working_dir
 }
