@@ -12,6 +12,7 @@ mod 'puppetlabs-concat', '10.1.0'
 mod 'puppetlabs-inifile', '6.6.1'
 mod 'puppetlabs-stdlib', '9.7.0'
 mod 'puppetlabs-cron_core', '2.1.0'
+mod 'puppetlabs-scheduled_task', '4.0.2'
 mod 'mcollective_agent_shell',
   :git => 'https://github.com/choria-plugins/shell-agent.git',
   :ref => 'main'
